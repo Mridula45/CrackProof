@@ -1,75 +1,170 @@
-# React + TypeScript + Vite
+# 🛡️ CrackProof
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Your Digital Safety Starts Here.
 
-Currently, two official plugins are available:
+CrackProof is an interactive cybersecurity awareness platform designed to help users understand online security, strengthen password practices, and stay protected in the digital world.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Password Analyzer** – Evaluate password strength and identify security weaknesses.
+- **Password Generator** – Generate strong and secure passwords.
+- **Cyber Awareness** – Learn essential cybersecurity practices and online safety tips.
+- **Security Quiz** – Test your cybersecurity knowledge through interactive questions.
+- **Attack Case Studies** – Explore real-world cybersecurity incidents and learn from them.
+- **Multilingual Support** – Access the platform in English, Tamil, and Hindi.
+- **Settings** – Customize your language preferences.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎨 Interface
 
-## Expanding the ESLint configuration
+CrackProof features a modern cybersecurity-inspired interface with a dark blue theme, interactive elements, and accessible typography.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- Lucide React
+- Zxcvbn
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Prerequisites
 
+Make sure you have Node.js and npm installed.
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Mridula45/CrackProof.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd CrackProof
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 🏗️ Build
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🌐 Languages Supported
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- English
+- தமிழ் (Tamil)
+- हिन्दी (Hindi)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🎯 Project Goal
 
+To make cybersecurity knowledge accessible, interactive, and easy to understand, encouraging safer digital habits for everyone.
+
+---
+
+**CrackProof – Think Smart. Stay Secure.** 🔐
+# 🛡️ CrackProof
+
+### Your Digital Safety Starts Here.
+
+CrackProof is an interactive cybersecurity awareness platform designed to help users understand online security, strengthen password practices, and stay protected in the digital world.
+
+## ✨ Features
+
+- **Password Analyzer** – Evaluate password strength and identify security weaknesses.
+- **Password Generator** – Generate strong and secure passwords.
+- **Cyber Awareness** – Learn essential cybersecurity practices and online safety tips.
+- **Security Quiz** – Test your cybersecurity knowledge through interactive questions.
+- **Attack Case Studies** – Explore real-world cybersecurity incidents and learn from them.
+- **Multilingual Support** – Access the platform in English, Tamil, and Hindi.
+- **Settings** – Customize your language preferences.
+
+## 🎨 Interface
+
+CrackProof features a modern cybersecurity-inspired interface with a dark blue theme, interactive elements, and accessible typography.
+
+## 🛠️ Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- Lucide React
+- Zxcvbn
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have Node.js and npm installed.
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Mridula45/CrackProof.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd CrackProof
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 🏗️ Build
+
+To create a production build:
+
+```bash
+npm run build
 ```
+
+## 🌐 Languages Supported
+
+- English
+- தமிழ் (Tamil)
+- हिन्दी (Hindi)
+
+## 🎯 Project Goal
+
+To make cybersecurity knowledge accessible, interactive, and easy to understand, encouraging safer digital habits for everyone.
+
+---
+
+**CrackProof – Think Smart. Stay Secure.** 🔐
