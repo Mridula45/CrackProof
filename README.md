@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ CrackProof
 
 ### Your Digital Safety Starts Here.
@@ -168,3 +169,7 @@ To make cybersecurity knowledge accessible, interactive, and easy to understand,
 ---
 
 **CrackProof – Think Smart. Stay Secure.** 🔐
+=======
+# CrackProof
+A Secure Password Strength Analyser and Recommender
+>>>>>>> 765929de38938116d2f027d978d11bc410ac8f66
