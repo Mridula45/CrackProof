@@ -1,0 +1,229 @@
+
+.cases-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px;
+  color: #eaf3ff;
+}
+
+.cases-header {
+  margin-bottom: 32px;
+}
+
+.cases-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #72c9f5;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.cases-header h1 {
+  font-size: clamp(36px, 5vw, 52px);
+  color: #f2f7ff;
+  margin-bottom: 12px;
+}
+
+.cases-header > p {
+  color: #a9bfd8;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 750px;
+}
+
+.cases-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px;
+  margin-bottom: 28px;
+  background: rgba(69, 156, 215, 0.09);
+  border: 1px solid rgba(114, 201, 245, 0.2);
+  border-radius: 17px;
+}
+
+.cases-intro-icon {
+  color: #83d7ed;
+  flex-shrink: 0;
+}
+
+.cases-intro h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.cases-intro p {
+  color: #b9cde1;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.cases-list {
+  display: grid;
+  gap: 20px;
+}
+
+.case-card {
+  background: linear-gradient(145deg, #142b49, #102139);
+  border: 1px solid rgba(117, 190, 240, 0.2);
+  border-radius: 19px;
+  overflow: hidden;
+}
+
+.case-card-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 25px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: #eaf3ff;
+  cursor: pointer;
+}
+
+.case-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #83d7ed;
+  background: rgba(83, 177, 229, 0.13);
+}
+
+.case-heading {
+  flex: 1;
+}
+
+.case-number {
+  color: #72c9f5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.case-heading h2 {
+  font-size: 23px;
+  margin: 6px 0 10px;
+}
+
+.case-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  color: #a9bfd8;
+  font-size: 14px;
+}
+
+.case-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.case-toggle {
+  color: #83d7ed;
+}
+
+.case-details {
+  padding: 0 28px 28px;
+  border-top: 1px solid rgba(117, 190, 240, 0.13);
+}
+
+.case-summary {
+  color: #d5e8f8;
+  font-size: 17px;
+  line-height: 1.8;
+  padding: 22px 0;
+}
+
+.case-detail-section {
+  margin-bottom: 22px;
+}
+
+.case-detail-section h3,
+.case-lesson h3 {
+  font-size: 18px;
+  color: #83d7ed;
+  margin-bottom: 8px;
+}
+
+.case-detail-section p,
+.case-lesson p {
+  color: #b9cde1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.case-lesson {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px;
+  border-radius: 13px;
+  background: rgba(76, 187, 143, 0.09);
+  border: 1px solid rgba(76, 187, 143, 0.2);
+}
+
+.case-lesson > svg {
+  flex-shrink: 0;
+  color: #65d9a5;
+}
+
+.case-lesson h3 {
+  color: #83e0b5;
+}
+
+.cases-footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+  padding: 22px;
+  border-radius: 15px;
+  background: rgba(83, 177, 229, 0.08);
+  color: #c5d8e9;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.cases-footer svg {
+  flex-shrink: 0;
+  color: #83d7ed;
+}
+
+@media (max-width: 650px) {
+  .cases-page {
+    padding: 20px 14px;
+  }
+
+  .case-card-header {
+    gap: 12px;
+    padding: 18px 14px;
+  }
+
+  .case-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .case-heading h2 {
+    font-size: 19px;
+  }
+
+  .case-details {
+    padding: 0 17px 20px;
+  }
+
+  .cases-intro {
+    padding: 18px;
+  }
+}
